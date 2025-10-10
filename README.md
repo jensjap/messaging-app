@@ -1,24 +1,10 @@
-# README
+bundle install
+bin/rails db:seed
+bin/rails s
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Navigate to http://localhost:3000/messages/new
+Type @
+Optional text to filter
+Select option
 
-Things you may want to cover:
-
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+TODO: process the message (see model/message.rb) and based on the @ type do something clever.
