@@ -1,6 +1,9 @@
 <%= form_with model: message do |form| %>
   <div class="field">
-    <%= form.label :content %>
+    <%= form.label :content, "Message" %>
     <%= form.rich_textarea :content %>
+  </div>
+  <div class="actions">
+    <%= form.submit "Send message.." %>
   </div>
 <% end %>
